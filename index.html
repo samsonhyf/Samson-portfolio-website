@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio website for Samson Huang, focused on industrial design, interaction design, HMI, and AI-augmented product systems."
+    />
+    <title>Portfolio | Samson Huang</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="site-bg" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <header class="site-header" aria-label="Main navigation">
+      <nav class="nav-shell">
+        <a class="brand" href="#home" aria-label="Portfolio home">Portfolio</a>
+        <div class="nav-links">
+          <span class="nav-active-pill" aria-hidden="true"></span>
+          <a class="nav-link nav-hover-target" data-nav-link href="#home">HOME</a>
+          <a class="nav-link nav-hover-target" data-nav-link href="#about-me">ABOUT ME</a>
+          <a class="nav-link nav-hover-target" data-nav-link href="#project">PROJECT</a>
+          <a class="nav-link nav-hover-target" data-nav-link href="#strength">STRENGTH</a>
+          <a data-nav-link class="nav-contact" href="#contact">CONTACT</a>
+        </div>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+      <div class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+        <a class="mobile-nav-link" data-nav-link href="#home">HOME</a>
+        <a class="mobile-nav-link" data-nav-link href="#about-me">ABOUT ME</a>
+        <a class="mobile-nav-link" data-nav-link href="#project">PROJECT</a>
+        <a class="mobile-nav-link" data-nav-link href="#strength">STRENGTH</a>
+        <a data-nav-link href="#contact">CONTACT</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section reveal" id="home" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <p class="hero-tag reveal-card">
+            <span></span>
+            INDUSTRIAL DESIGN / INTERACTION DESIGN
+          </p>
+          <h1 id="hero-title" class="reveal-card">
+            Thinking With <span>AI</span>.<br />
+            Designing For Humans.
+          </h1>
+          <p class="hero-subtitle reveal-card">
+            Industrial designer focused on AI-augmented product systems, HMI experiences,
+            interaction logic, and future-facing design research.
+          </p>
+          <a class="primary-btn reveal-card" href="#project">
+            View Projects
+            <img
+              class="btn-icon"
+              src="./assets/icons/icon-chevron-right.png"
+              alt=""
+              aria-hidden="true"
+            />
+          </a>
+        </div>
+      </section>
+
+      <section class="about section reveal" id="about-me" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-profile reveal-card">
+            <p class="section-label">ABOUT ME</p>
+            <h2 class="name-block">
+              黄逸飞
+              <span>Samson Huang</span>
+            </h2>
+            <figure class="portrait-card">
+              <img src="./assets/about me/03-about me-photo.png" alt="【待补充】" />
+            </figure>
+          </div>
+
+          <div class="about-content reveal-card">
+            <h2 id="about-title" class="section-title">
+              FROM PACKAGING<br />
+              STRUCTURE TO<br />
+              INTELLIGENT<br />
+              INTERACTION.
+            </h2>
+            <p class="body-copy">
+              I am currently a first-year postgraduate student in design at Jiangnan University and
+              have rich design experience. I started with packaging engineering and structure design,
+              then moved toward industrial design and interaction design. My current direction
+              focuses on HMI, UI/UX design, intelligent product systems, and interaction logic.
+            </p>
+
+            <div class="info-cards" aria-label="About information cards">
+              <article class="info-card glow-card reveal-card">
+                <h3>UI/UX</h3>
+                <p>Current interaction design focus on UX design and user experience design.</p>
+              </article>
+              <article class="info-card glow-card reveal-card">
+                <h3>AIGC</h3>
+                <p>Senior experience in vibe coding, using ai tools such as GhatGPT and Gemini.</p>
+              </article>
+              <article class="info-card glow-card reveal-card">
+                <h3>3+</h3>
+                <p>Years working experience with different departments and foreign contries.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="project section reveal" id="project" aria-labelledby="project-title">
+        <div class="container">
+          <div class="project-heading reveal-card">
+            <div>
+              <p class="section-label">SELECTED PROJECT</p>
+              <h2 id="project-title" class="section-title">
+                PROJECTS AS<br />
+                LAUNCHABLE DESIGN<br />
+                SYSTEMS.
+              </h2>
+            </div>
+            <p class="project-subtitle">
+              A focused set of projects connecting physical products, AIGC,digital systems, and user
+              experience.
+            </p>
+          </div>
+
+          <div class="project-list" aria-label="Selected project list">
+            <article
+              class="project-card glow-card reveal-card"
+              data-project-id="project-01"
+              data-project-title="AIGC Food APP"
+              data-project-card
+            >
+              <div class="project-main">
+                <span class="project-number">01</span>
+                <h3>AIGC Food APP</h3>
+              </div>
+              <button
+                class="case-btn case-link-icon project-more-button"
+                type="button"
+                data-project-detail-trigger="project-01"
+                aria-label="Open AIGC Food APP project detail"
+              >
+                <span class="project-more-text">View More</span>
+                <img src="./assets/icons/icon-chevron-right.png" alt="" aria-hidden="true" />
+              </button>
+              <div class="project-cover">
+                <img
+                  src="./assets/project/cover/04-project-cover-AIGC FOOD APP_converted.webp"
+                  alt="AIGC Food APP project cover"
+                />
+              </div>
+            </article>
+
+            <article
+              class="project-card glow-card reveal-card"
+              data-project-id="project-02"
+              data-project-title="Medical Cart System"
+              data-project-card
+            >
+              <div class="project-main">
+                <span class="project-number">02</span>
+                <h3>Medical Cart System</h3>
+              </div>
+              <button
+                class="case-btn case-link-icon project-more-button"
+                type="button"
+                data-project-detail-trigger="project-02"
+                aria-label="Open Medical Cart System project detail"
+              >
+                <span class="project-more-text">View More</span>
+                <img src="./assets/icons/icon-chevron-right.png" alt="" aria-hidden="true" />
+              </button>
+              <div class="project-cover">
+                <img
+                  src="./assets/project/cover/04-project-cover-Medical Cart System_converted.webp"
+                  alt="Medical Cart System project cover"
+                />
+              </div>
+            </article>
+
+            <article
+              class="project-card glow-card reveal-card"
+              data-project-id="project-03"
+              data-project-title="Assistance & Companion Robot"
+              data-project-card
+            >
+              <div class="project-main">
+                <span class="project-number">03</span>
+                <h3>Assistance &amp; Companion Robot</h3>
+              </div>
+              <button
+                class="case-btn case-link-icon project-more-button"
+                type="button"
+                data-project-detail-trigger="project-03"
+                aria-label="Open Assistance & Companion Robot project detail"
+              >
+                <span class="project-more-text">View More</span>
+                <img src="./assets/icons/icon-chevron-right.png" alt="" aria-hidden="true" />
+              </button>
+              <div class="project-cover">
+                <img
+                  src="./assets/project/cover/04-project-cover-Assistance&amp;Companion Robot_converted.webp"
+                  alt="Assistance &amp; Companion Robot project cover"
+                />
+              </div>
+            </article>
+
+            <article
+              class="project-card glow-card reveal-card"
+              data-project-id="project-04"
+              data-project-title="Product Design Aesthetics"
+              data-project-card
+            >
+              <div class="project-main">
+                <span class="project-number">04</span>
+                <h3>Product Design Aesthetics</h3>
+              </div>
+              <button
+                class="case-btn case-link-icon project-more-button"
+                type="button"
+                data-project-detail-trigger="project-04"
+                aria-label="Open Product Design Aesthetics project detail"
+              >
+                <span class="project-more-text">View More</span>
+                <img src="./assets/icons/icon-chevron-right.png" alt="" aria-hidden="true" />
+              </button>
+              <div class="project-cover">
+                <img
+                  src="./assets/project/cover/04-project-cover-Product Design Aesthetics_converted.webp"
+                  alt="Product Design Aesthetics project cover"
+                />
+              </div>
+            </article>
+
+            <article
+              class="project-card glow-card reveal-card"
+              data-project-id="project-05"
+              data-project-title="Food Education"
+              data-project-card
+            >
+              <div class="project-main">
+                <span class="project-number">05</span>
+                <h3>Food Education</h3>
+              </div>
+              <button
+                class="case-btn case-link-icon project-more-button"
+                type="button"
+                data-project-detail-trigger="project-05"
+                aria-label="Open Food Education project detail"
+              >
+                <span class="project-more-text">View More</span>
+                <img src="./assets/icons/icon-chevron-right.png" alt="" aria-hidden="true" />
+              </button>
+              <div class="project-cover">
+                <img
+                  src="./assets/project/cover/04-project-cover-Food Education_converted.webp"
+                  alt="Food Education project cover"
+                />
+              </div>
+            </article>
+
+            <article
+              class="project-card glow-card reveal-card"
+              data-project-id="project-06"
+              data-project-title="Packaging Design"
+              data-project-card
+            >
+              <div class="project-main">
+                <span class="project-number">06</span>
+                <h3>Packaging Design</h3>
+              </div>
+              <button
+                class="case-btn case-link-icon project-more-button"
+                type="button"
+                data-project-detail-trigger="project-06"
+                aria-label="Open Packaging Design project detail"
+              >
+                <span class="project-more-text">View More</span>
+                <img src="./assets/icons/icon-chevron-right.png" alt="" aria-hidden="true" />
+              </button>
+              <div class="project-cover">
+                <img
+                  src="./assets/project/cover/04-project-cover-Packaging Design_converted.webp"
+                  alt="Packaging Design project cover"
+                />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="strength section reveal" id="strength" aria-labelledby="strength-title">
+        <div class="container strength-grid">
+          <div class="strength-copy reveal-card">
+            <p class="section-label">PERSONAL STRENGTH</p>
+            <span class="accent-line" aria-hidden="true"></span>
+            <h2 id="strength-title" class="section-title">
+              AI-AUGMENTED<br />
+              DESIGN CAPABILITIES
+            </h2>
+            <p class="strength-subtitle">
+              A cross-disciplinary design toolkit combining bilingual communication, packaging
+              structure, AI workflows, and systemic service thinking.
+            </p>
+          </div>
+
+          <div class="strength-cards" aria-label="Personal strength cards">
+            <article class="strength-card strength-feature glow-card reveal-card">
+              <div class="card-heading strength-card-header">
+                <img src="./assets/icons/icon-chatgpt.png" alt="" />
+                <h3>AI Workflow &amp; Vibe Coding</h3>
+              </div>
+              <p class="strength-description">
+                Skilled in using AIGC tools, vibe coding, prompt-based workflows, and AI-assisted
+                prototyping to accelerate research, visualization, interface exploration, and
+                website creation.
+              </p>
+              <div class="strength-divider" aria-hidden="true"></div>
+              <div class="chip-row strength-tags">
+                <span>AIGC</span>
+                <span>Vibe Coding</span>
+                <span>Prompt Engineering</span>
+              </div>
+            </article>
+
+            <article class="strength-card glow-card reveal-card">
+              <div class="card-heading strength-card-header">
+                <img src="./assets/icons/icon-system.png" alt="" />
+                <h3>System Design Thinking</h3>
+              </div>
+              <p class="strength-description">
+                Strong ability to analyze complex workflows, map stakeholders, build service
+                blueprints, and transform fragmented problems into structured design systems.
+              </p>
+              <div class="strength-divider" aria-hidden="true"></div>
+              <div class="chip-row strength-tags">
+                <span>Design Strategy</span>
+                <span>System Thinking</span>
+              </div>
+            </article>
+
+            <article class="strength-card glow-card reveal-card">
+              <div class="card-heading strength-card-header">
+                <img src="./assets/icons/icon-connect.png" alt="" />
+                <h3>Cross-Disciplinary Packaging Background</h3>
+              </div>
+              <p class="strength-description">
+                A packaging engineering background with hands-on experience in paper structure,
+                material logic, manufacturability, and physical product constraints.
+              </p>
+              <div class="strength-divider" aria-hidden="true"></div>
+              <div class="chip-row strength-tags">
+                <span>Material Logic</span>
+                <span>Vibe Coding</span>
+                <span>Manufacturing</span>
+              </div>
+            </article>
+
+            <article class="strength-card glow-card reveal-card">
+              <div class="card-heading strength-card-header">
+                <img src="./assets/icons/icon-global.png" alt="" />
+                <h3>Bilingual Communication</h3>
+              </div>
+              <p class="strength-description">
+                Strong English communication ability for global design research, case study reading,
+                presentation writing, and cross-cultural collaboration.
+              </p>
+              <div class="strength-divider" aria-hidden="true"></div>
+              <div class="chip-row strength-tags">
+                <span>English</span>
+                <span>Presentation</span>
+                <span>Co-Working</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section reveal" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="contact-card glow-card reveal-card">
+            <h2 id="contact-title">Design shapes a finer life.</h2>
+            <p>
+              Together, we will uncover new creative opportunities in design, harness the power of
+              AI, and build an enhanced way of life.
+            </p>
+            <div class="contact-actions">
+              <a class="primary-btn contact-btn" href="mailto:samson_hyf@163.com">
+                <img src="./assets/icons/icon-email.png" alt="" />
+                Email Me
+              </a>
+              <a
+                class="secondary-btn"
+                href="./assets/黄逸飞-作品集-2026.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Portfolio PDF
+              </a>
+            </div>
+            <div class="contact-divider" aria-hidden="true"></div>
+            <div class="contact-footer">
+              <div class="contact-info">
+                <a href="tel:18814370918">
+                  <img src="./assets/icons/icon-telephone.png" alt="" />
+                  18814370918
+                </a>
+                <a href="mailto:samson_hyf@163.com">
+                  <img src="./assets/icons/icon-email.png" alt="" />
+                  samson_hyf@163.com
+                </a>
+              </div>
+              <small>Samson Design © 2026</small>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="project-detail-modal" aria-hidden="true" data-project-detail-modal>
+      <div class="project-detail-overlay" data-project-detail-close></div>
+      <div
+        class="project-detail-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Project detail images"
+      >
+        <button class="project-detail-close" type="button" aria-label="Close project detail" data-project-detail-close>
+          ×
+        </button>
+        <div class="project-detail-scroll" data-project-detail-scroll></div>
+      </div>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
